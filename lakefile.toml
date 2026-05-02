@@ -1,6 +1,6 @@
 name = "Aoc2025"
 version = "0.1.0"
-defaultTargets = ["day01"]
+defaultTargets = ["day01", "day02", "day03", "day04"]
 
 [[require]]
 name = "mathlib"
@@ -13,3 +13,15 @@ name = "Aoc2025"
 [[lean_exe]]
 name = "day01"
 root = "Aoc2025.Day01"
+
+[[lean_exe]]
+name = "day02"
+root = "Aoc2025.Day02"
+
+[[lean_exe]]
+name = "day03"
+root = "Aoc2025.Day03"
+
+[[lean_exe]]
+name = "day04"
+root = "Aoc2025.Day04"
