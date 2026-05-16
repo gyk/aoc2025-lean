@@ -1,11 +1,11 @@
 name = "Aoc2025"
 version = "0.1.0"
-defaultTargets = ["day01", "day02", "day03", "day04", "day05"]
+defaultTargets = ["day01", "day02", "day03", "day04", "day05", "day06"]
 
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.28.0"
+rev = "v4.30.0-rc2"
 
 [[lean_lib]]
 name = "Aoc2025"
@@ -29,3 +29,7 @@ root = "Aoc2025.Day04"
 [[lean_exe]]
 name = "day05"
 root = "Aoc2025.Day05"
+
+[[lean_exe]]
+name = "day06"
+root = "Aoc2025.Day06"
